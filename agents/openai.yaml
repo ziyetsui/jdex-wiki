@@ -1,0 +1,4 @@
+interface:
+  display_name: "JDex Wiki"
+  short_description: "Build a local Johnny.Decimal wiki from folders"
+  default_prompt: "Use $jdex-wiki to set up @wiki, then classify this folder into my local wiki and update the JDex."
